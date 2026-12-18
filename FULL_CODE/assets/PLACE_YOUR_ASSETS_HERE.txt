@@ -1,0 +1,5 @@
+Place your static logo and hospital backdrop files here:
+- Logo (static image, NOT GIF): aims_logo.png (or aims_logo.jpg / aims_logo.jpeg)
+- Hospital backdrop (moving GIF or panning photo): hospital_bg.gif (or hospital_bg.png / hospital_bg.jpg)
+
+If no hospital_bg.* file is placed here, app.py renders a built-in purple hospital SVG fallback.
