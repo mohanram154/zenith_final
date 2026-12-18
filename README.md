@@ -1,6 +1,6 @@
 # Arundhati Hospital & Medical College — Offline OPD Triage Assistant
 
-A 100% offline, CPU-only, clinician-assisting Outpatient Department (OPD) triage system designed for high-volume walk-in workflows at **Arundhati Hospital & Medical College, Dundigal, Hyderabad, Telangana**. Built to replace unsafe First-Come, First-Served (FCFS) queues, it converts noisy, multilingual front-desk registrations into prioritized acuity levels (**Levels 1–5** or **`ABSTAIN`**), primary department routing, and printable OPD token slips in milliseconds.
+A 100% offline, CPU-only, clinician-assisting Outpatient Department (OPD) triage system designed for high-volume walk-in workflows at **Arundhati Hospital & Medical College, Dundigal, Hyderabad, Telangana**. 
 
 - **Zero-Vital & Multi-Layer Safety Net:** Combines a **Layer 0 visual/crash bypass** (immediate Level 1 routing for unresponsive, apnoeic, choking, seizing, or heavily bleeding arrivals without waiting for BP/sugar/SpO2) with age-adjusted vital rules, **NEWS2**, **qSOFA**, and **Shock Index**.
 - **Multilingual Stacked ML Engine:** Normalizes **English, Hinglish/Hindi, Telugu, and Tamil** complaints with negation handling and runs a locally trained **Stacked Clinical Ensemble** (`LogisticRegression` + calibrated `LinearSVC` + `HistGradientBoostingClassifier`).
