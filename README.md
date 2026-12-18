@@ -1,13 +1,19 @@
 # Arundhati Hospital & Medical College — Offline OPD Triage Assistant
 
-An offline, CPU-only, clinician-assisting Outpatient Department (OPD) triage decision-support system built for high-volume hospital intake workflows (modeled for **Arundhati Hospital & Medical College, Dundigal, Hyderabad, Telangana**).
+A 100% offline, CPU-only, clinician-assisting Outpatient Department (OPD) triage system designed for high-volume walk-in workflows at **Arundhati Hospital & Medical College, Dundigal, Hyderabad, Telangana**. Built to replace unsafe First-Come, First-Served (FCFS) queues, it converts noisy, multilingual front-desk registrations into prioritized acuity levels (**Levels 1–5** or **`ABSTAIN`**), primary department routing, and printable OPD token slips in milliseconds.
+
+- **Zero-Vital & Multi-Layer Safety Net:** Combines a **Layer 0 visual/crash bypass** (immediate Level 1 routing for unresponsive, apnoeic, choking, seizing, or heavily bleeding arrivals without waiting for BP/sugar/SpO2) with age-adjusted vital rules, **NEWS2**, **qSOFA**, and **Shock Index**.
+- **Multilingual Stacked ML Engine:** Normalizes **English, Hinglish/Hindi, Telugu, and Tamil** complaints with negation handling and runs a locally trained **Stacked Clinical Ensemble** (`LogisticRegression` + calibrated `LinearSVC` + `HistGradientBoostingClassifier`).
 
 OUTPUT:
 ## 1 ) DashBoard Page
 <img width="1792" height="1015" alt="image" src="https://github.com/user-attachments/assets/0e26d3da-04af-47bf-a026-a220d86d601a" />
 
-## 2 ) Level-1 Severity prediction(Level 1 and Level 2)
+## 2 ) Severity prediction(Level 1 and Level 2)
 <img width="1807" height="1026" alt="image" src="https://github.com/user-attachments/assets/36a48983-810c-4d02-8317-0f57748ee520" />
+
+## 2 ) Severity prediction(Level 1 and Level 2)
+<img width="1797" height="1030" alt="image" src="https://github.com/user-attachments/assets/7cc5b09f-a17d-4092-afa5-6c22d0a7d975" />
 
 ## 3 ) Token Generation
 <img width="1005" height="811" alt="image" src="https://github.com/user-attachments/assets/ff3dc6ca-c733-4077-81de-61382ae87c1d" />
