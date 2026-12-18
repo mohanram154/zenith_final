@@ -4,12 +4,10 @@ An offline, CPU-only, clinician-assisting Outpatient Department (OPD) triage dec
 
 OUTPUT:
 ## 1 ) DashBoard Page
-<img width="1800" height="1031" alt="image" src="https://github.com/user-attachments/assets/f4f872bb-43e8-4599-8692-65752737a0a2" />
-## 2 ) Safety Audit Page(Triage Level Checking)
-<img width="555" height="860" alt="image" src="https://github.com/user-attachments/assets/7d45b6ce-1ff4-410f-af5e-6c9acac049fb" />
-## 3 ) Level-1 Severity prediction(Level 1)
-<img width="555" height="860" alt="image" src="https://github.com/user-attachments/assets/f0cafe69-8bbd-4530-815a-3a320ac4568f" />
-## 4 ) Token Generation
+<img width="1792" height="1015" alt="image" src="https://github.com/user-attachments/assets/0e26d3da-04af-47bf-a026-a220d86d601a" />
+## 2 ) Level-1 Severity prediction(Level 1 and Level 2)
+<img width="1807" height="1026" alt="image" src="https://github.com/user-attachments/assets/36a48983-810c-4d02-8317-0f57748ee520" />
+## 3 ) Token Generation
 <img width="1005" height="811" alt="image" src="https://github.com/user-attachments/assets/ff3dc6ca-c733-4077-81de-61382ae87c1d" />
 
 ---
