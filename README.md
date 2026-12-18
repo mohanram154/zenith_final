@@ -5,8 +5,10 @@ An offline, CPU-only, clinician-assisting Outpatient Department (OPD) triage dec
 OUTPUT:
 ## 1 ) DashBoard Page
 <img width="1792" height="1015" alt="image" src="https://github.com/user-attachments/assets/0e26d3da-04af-47bf-a026-a220d86d601a" />
+
 ## 2 ) Level-1 Severity prediction(Level 1 and Level 2)
 <img width="1807" height="1026" alt="image" src="https://github.com/user-attachments/assets/36a48983-810c-4d02-8317-0f57748ee520" />
+
 ## 3 ) Token Generation
 <img width="1005" height="811" alt="image" src="https://github.com/user-attachments/assets/ff3dc6ca-c733-4077-81de-61382ae87c1d" />
 
